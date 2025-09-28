@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=============== FAVICON ===============-->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicons/site.webmanifest">
+    <link rel="mask-icon" href="assets/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="assets/favicons/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="assets/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#a789d4">
+
+    <!--=============== BOXICONS ===============-->
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <title> Moses' Portfolio </title>
+</head>
+
+<body>
+    <!--=============== HEADER ===============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Moses</a>
+
+            <div class="nav__menu">
+                <ul class="nav__list">
+                    <li class="nav__item ">
+                        <a href="#home" class="nav__link">
+                            <i class='bx bx-home'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item ">
+                        <a href="#about" class="nav__link">
+                            <i class='bx bx-user'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">
+                            <i class='bx bx-book'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">
+                            <i class='bx bx-briefcase-alt-2'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#challenges" class="nav__link">
+                            <i class='bx bx-code-alt'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">
+                            <i class='bx bx-message-square-dots'></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!--=============== theme change button ===============-->
+            <i class='bx bx-moon change-theme change-theme-button' id="theme-button"></i>
+
+        </nav>
+    </header>
+
+    <!--=============== MAIN ===============-->
+    <main class="main">
+        <!--=============== HOME ===============-->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <span class="home__greeting">Hello, I'm</span>
+                    <h1 class="home__name">Makutsa Moses</h1>
+                    <h3 class="home__education">Full-Stack Developer & Cybersecurity Enthusiast</h3>
+                    <p class="home__description">
+                        Passionate about creating innovative web solutions and solving complex security challenges. 
+                        I combine technical expertise with creative problem-solving to deliver exceptional digital experiences.
+                    </p>
+
+                    <div class="home__button">
+                        <a download="" href="assets/pdf/Moses_Makutsa_CV.pdf" class="button button--ghost">
+                            Download CV
+                        </a>
+
+                        <a href="#about" class="button">About</a>
+                    </div>
+                </div>
+
+                <div class="home__handle">
+                    <img src="assets/img/huncho.jpg" alt="" class="home__img">
+                </div>
+
+                <div class="home__social">
+                    <a href="https://linkedin.com/in/mosesmakutsa" target="_blank" class="home__social-link">
+                        <i class='bx bxl-linkedin'></i>
+                    </a>
+                    <a href="https://github.com/makutsa" target="_blank" class="home__social-link">
+                        <i class='bx bxl-github'></i>
+                    </a>
+                    <a href="mailto:mosesokwiri46@gmail.com" target="_blank" class="home__social-link">
+                        <i class='bx bx-envelope'></i>
+                    </a>
+                </div>
+
+                <a href="#about" class="home__scroll">
+                    <i class='bx bx-mouse home__scroll-icon'></i>
+                    <span class="home__scroll-name">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!--=============== ABOUT ===============-->
+        <section class="about section" id="about">
+            <span class="section__subtitle">My Intro</span>
+            <h2 class="section__title">About Me</h2>
+
+            <div class="about__container container grid">
+                <img src="assets/img/huncho2.jpg" alt="" class="about__img">
+
+                <div class="about__data">
+                    <div class="about__info">
+                        <div class="about__box">
+                            <i class='bx bx-award about__icon'></i>
+                            <h3 class="about__title">Experience</h3>
+                            <span class="about__subtitle">4+ Years</span>
+                        </div>
+                        <div class="about__box">
+                            <i class='bx bx-briefcase-alt about__icon'></i>
+                            <h3 class="about__title">Projects</h3>
+                            <span class="about__subtitle">25+ Completed</span>
+                        </div>
+                        <div class="about__box">
+                            <i class='bx bx-code-alt about__icon'></i>
+                            <h3 class="about__title">Certifications</h3>
+                            <span class="about__subtitle">5+ Achieved</span>
+                        </div>
+                    </div>
+
+                    <p class="about__description">
+                        I am a passionate Full-Stack Developer with expertise in modern web technologies and a strong interest in cybersecurity. 
+                        My journey includes academic excellence, hands-on project development, and continuous learning in emerging technologies. 
+                        I specialize in creating robust, scalable applications while maintaining a keen eye for security best practices.
+                    </p>
+
+                    <div class="about__details">
+                        <h4 class="about__details-title">Academic Background</h4>
+                        <p class="about__details-text">
+                            • Bachelor's Degree in Computer Science/Information Technology<br>
+                            • Specialized coursework in Web Development, Database Systems, and Network Security<br>
+                            • Active participation in coding competitions and hackathons
+                        </p>
+
+                        <h4 class="about__details-title">Professional Experience</h4>
+                        <p class="about__details-text">
+                            • 4+ years of experience in full-stack web development<br>
+                            • Expertise in modern JavaScript frameworks and backend technologies<br>
+                            • Experience with cloud platforms and DevOps practices<br>
+                            • Strong background in API development and database design
+                        </p>
+
+                        <h4 class="about__details-title">Certifications & Skills</h4>
+                        <p class="about__details-text">
+                            • AWS Cloud Practitioner, Google Cloud Platform<br>
+                            • Certified in various programming languages and frameworks<br>
+                            • Cybersecurity fundamentals and ethical hacking<br>
+                            • Agile/Scrum methodologies and version control systems
+                        </p>
+                    </div>
+
+                    <a href="#contact" class="button about__button-contact">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== SKILLS ===============-->
+        <section class="skills section" id="skills">
+            <span class="section__subtitle">My Abilities</span>
+            <h2 class="section__title">My Experience</h2>
+
+            <div class="skills__container container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title">Frontend Development</h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">HTML</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">CSS/SCSS</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Javascript</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Bootstrap</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Git</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">React</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title">Backend Development</h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Node JS</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Python</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">MySQL</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">PHP</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Firebase</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Mongo DB</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!--=============== SERVICES ===============-->
+        <section class="services section">
+            <span class="section__subtitle">My Services</span>
+            <h2 class="section__title">What I Offer</h2>
+
+            <div class="services__container container grid">
+                <div class="services__card">
+                    <div class="serv">
+                        <h3 class="services__title">Product <br> Designing</h3>
+
+                        <span class="services__button">
+                            See More <i class='bx bx-right-arrow services__icon'></i>
+                        </span>
+                    </div>
+
+
+                    <div class="services__modal">
+                        <div class="services__modal-content">
+                            <i class='bx bx-x services__modal-close'></i>
+
+                            <h3 class="services__modal-title">Product Designing</h3>
+
+                            <p class="services__modal-description">
+                                I design and develop the consumer products with creative ability and
+                                hands-on approach which stisfies the customers' and markets' needs and trends.
+                            </p>
+
+                            <ul class="services__modal-list">
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I develop the user interfaces.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Web Page design and development.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I create the UX element interactions.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I position your company brand.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Create modern 3-D experiences.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__card">
+                    <h3 class="services__title">UI/UX <br> Designing</h3>
+
+                    <span class="services__button">
+                        See More <i class='bx bx-right-arrow services__icon'></i>
+                    </span>
+
+                    <div class="services__modal">
+                        <div class="services__modal-content">
+                            <i class='bx bx-x services__modal-close'></i>
+
+                            <h3 class="services__modal-title">UI/UX Designing</h3>
+
+                            <p class="services__modal-description">
+                                I design and develop the consumer products with creative ability and
+                                hands-on approach which stisfies the customers' and markets' needs and trends.
+                            </p>
+
+                            <ul class="services__modal-list">
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I develop the user interfaces.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Web Page design and development.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I create the UX element interactions.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I position your company brand.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Create modern 3-D experiences.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__card">
+                    <h3 class="services__title">Visual <br> Designing</h3>
+
+                    <span class="services__button">
+                        See More <i class='bx bx-right-arrow services__icon'></i>
+                    </span>
+
+                    <div class="services__modal">
+                        <div class="services__modal-content">
+                            <i class='bx bx-x services__modal-close'></i>
+
+                            <h3 class="services__modal-title">Visual Designing</h3>
+
+                            <p class="services__modal-description">
+                                I design and develop the consumer products with creative ability and
+                                hands-on approach which stisfies the customers' and markets' needs and trends.
+                            </p>
+
+                            <ul class="services__modal-list">
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I develop the user interfaces.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Web Page design and development.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I create the UX element interactions.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        I position your company brand.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Create modern 3-D experiences.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== PROJECTS ===============-->
+        <section class="projects section" id="projects">
+            <span class="section__subtitle">My Portfolio</span>
+            <h2 class="section__title">Featured Projects</h2>
+
+            <div class="projects__container container grid">
+                <div class="project__card">
+                    <img src="assets/img/work1.jpg" alt="E-Commerce Platform" class="project__img">
+                    <div class="project__content">
+                        <h3 class="project__title">E-Commerce Platform</h3>
+                        <p class="project__description">
+                            A full-stack e-commerce solution built with React, Node.js, and MongoDB. 
+                            Features include user authentication, payment processing, inventory management, and admin dashboard.
+                        </p>
+                        <div class="project__tech">
+                            <span class="tech__tag">React</span>
+                            <span class="tech__tag">Node.js</span>
+                            <span class="tech__tag">MongoDB</span>
+                            <span class="tech__tag">Stripe API</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="#" class="project__button">
+                                Live Demo <i class='bx bx-right-arrow project__icon'></i>
+                            </a>
+                            <a href="#" class="project__button project__button--ghost">
+                                GitHub <i class='bx bxl-github'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <img src="assets/img/work2.jpg" alt="Task Management App" class="project__img">
+                    <div class="project__content">
+                        <h3 class="project__title">Task Management App</h3>
+                        <p class="project__description">
+                            A collaborative task management application with real-time updates, team collaboration features, 
+                            and advanced project tracking capabilities.
+                        </p>
+                        <div class="project__tech">
+                            <span class="tech__tag">Vue.js</span>
+                            <span class="tech__tag">Express.js</span>
+                            <span class="tech__tag">Socket.io</span>
+                            <span class="tech__tag">PostgreSQL</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="#" class="project__button">
+                                Live Demo <i class='bx bx-right-arrow project__icon'></i>
+                            </a>
+                            <a href="#" class="project__button project__button--ghost">
+                                GitHub <i class='bx bxl-github'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <img src="assets/img/work3.jpg" alt="Weather Dashboard" class="project__img">
+                    <div class="project__content">
+                        <h3 class="project__title">Weather Dashboard</h3>
+                        <p class="project__description">
+                            A responsive weather application with location-based forecasts, interactive maps, 
+                            and detailed weather analytics with data visualization.
+                        </p>
+                        <div class="project__tech">
+                            <span class="tech__tag">JavaScript</span>
+                            <span class="tech__tag">Chart.js</span>
+                            <span class="tech__tag">OpenWeather API</span>
+                            <span class="tech__tag">CSS3</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="#" class="project__button">
+                                Live Demo <i class='bx bx-right-arrow project__icon'></i>
+                            </a>
+                            <a href="#" class="project__button project__button--ghost">
+                                GitHub <i class='bx bxl-github'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <img src="assets/img/work4.jpg" alt="Social Media Analytics" class="project__img">
+                    <div class="project__content">
+                        <h3 class="project__title">Social Media Analytics</h3>
+                        <p class="project__description">
+                            A comprehensive analytics dashboard for social media metrics with real-time data processing, 
+                            custom reporting, and interactive visualizations.
+                        </p>
+                        <div class="project__tech">
+                            <span class="tech__tag">Python</span>
+                            <span class="tech__tag">Django</span>
+                            <span class="tech__tag">D3.js</span>
+                            <span class="tech__tag">Redis</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="#" class="project__button">
+                                Live Demo <i class='bx bx-right-arrow project__icon'></i>
+                            </a>
+                            <a href="#" class="project__button project__button--ghost">
+                                GitHub <i class='bx bxl-github'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== LAB CHALLENGES ===============-->
+        <section class="challenges section" id="challenges">
+            <span class="section__subtitle">Security & CTF</span>
+            <h2 class="section__title">Lab Challenges</h2>
+
+            <div class="challenges__container container grid">
+                <div class="challenge__card">
+                    <div class="challenge__header">
+                        <h3 class="challenge__title">SQL Injection Challenge</h3>
+                        <span class="challenge__difficulty">Medium</span>
+                    </div>
+                    <div class="challenge__content">
+                        <h4 class="challenge__subtitle">Problem Statement</h4>
+                        <p class="challenge__description">
+                            A web application with a login form was vulnerable to SQL injection attacks. 
+                            The challenge was to bypass authentication and extract sensitive data from the database.
+                        </p>
+                        
+                        <h4 class="challenge__subtitle">Approach</h4>
+                        <p class="challenge__description">
+                            • Analyzed the login form for potential injection points<br>
+                            • Used manual testing with common SQL injection payloads<br>
+                            • Employed automated tools like SQLmap for comprehensive testing<br>
+                            • Extracted database schema and sensitive information
+                        </p>
+                        
+                        <div class="challenge__tools">
+                            <h4 class="challenge__subtitle">Tools Used</h4>
+                            <div class="tools__list">
+                                <span class="tool__tag">Burp Suite</span>
+                                <span class="tool__tag">SQLmap</span>
+                                <span class="tool__tag">Manual Testing</span>
+                                <span class="tool__tag">Browser DevTools</span>
+                            </div>
+                        </div>
+                        
+                        <h4 class="challenge__subtitle">Key Lessons</h4>
+                        <p class="challenge__description">
+                            • Importance of input validation and parameterized queries<br>
+                            • Understanding different types of SQL injection attacks<br>
+                            • Effective use of automated tools combined with manual testing<br>
+                            • Database enumeration techniques and privilege escalation
+                        </p>
+                    </div>
+                </div>
+
+                <div class="challenge__card">
+                    <div class="challenge__header">
+                        <h3 class="challenge__title">Cross-Site Scripting (XSS)</h3>
+                        <span class="challenge__difficulty">Easy</span>
+                    </div>
+                    <div class="challenge__content">
+                        <h4 class="challenge__subtitle">Problem Statement</h4>
+                        <p class="challenge__description">
+                            A web application allowed user input without proper sanitization, 
+                            leading to stored XSS vulnerabilities that could be exploited to steal user sessions.
+                        </p>
+                        
+                        <h4 class="challenge__subtitle">Approach</h4>
+                        <p class="challenge__description">
+                            • Identified input fields that reflected user data<br>
+                            • Tested various XSS payloads (reflected and stored)<br>
+                            • Bypassed client-side filters and WAFs<br>
+                            • Demonstrated session hijacking capabilities
+                        </p>
+                        
+                        <div class="challenge__tools">
+                            <h4 class="challenge__subtitle">Tools Used</h4>
+                            <div class="tools__list">
+                                <span class="tool__tag">XSS Hunter</span>
+                                <span class="tool__tag">Burp Suite</span>
+                                <span class="tool__tag">Custom Payloads</span>
+                                <span class="tool__tag">Browser Console</span>
+                            </div>
+                        </div>
+                        
+                        <h4 class="challenge__subtitle">Key Lessons</h4>
+                        <p class="challenge__description">
+                            • Critical importance of output encoding and input validation<br>
+                            • Different types of XSS attacks and their implications<br>
+                            • Content Security Policy (CSP) implementation<br>
+                            • Session management and secure cookie practices
+                        </p>
+                    </div>
+                </div>
+
+                <div class="challenge__card">
+                    <div class="challenge__header">
+                        <h3 class="challenge__title">Network Penetration Testing</h3>
+                        <span class="challenge__difficulty">Hard</span>
+                    </div>
+                    <div class="challenge__content">
+                        <h4 class="challenge__subtitle">Problem Statement</h4>
+                        <p class="challenge__description">
+                            A simulated corporate network required comprehensive penetration testing 
+                            to identify vulnerabilities and potential attack vectors across multiple systems.
+                        </p>
+                        
+                        <h4 class="challenge__subtitle">Approach</h4>
+                        <p class="challenge__description">
+                            • Conducted network reconnaissance and service enumeration<br>
+                            • Performed vulnerability scanning and assessment<br>
+                            • Exploited identified weaknesses to gain initial access<br>
+                            • Performed privilege escalation and lateral movement
+                        </p>
+                        
+                        <div class="challenge__tools">
+                            <h4 class="challenge__subtitle">Tools Used</h4>
+                            <div class="tools__list">
+                                <span class="tool__tag">Nmap</span>
+                                <span class="tool__tag">Metasploit</span>
+                                <span class="tool__tag">Nessus</span>
+                                <span class="tool__tag">Wireshark</span>
+                            </div>
+                        </div>
+                        
+                        <h4 class="challenge__subtitle">Key Lessons</h4>
+                        <p class="challenge__description">
+                            • Importance of comprehensive network security assessment<br>
+                            • Understanding of common network vulnerabilities and exploits<br>
+                            • Post-exploitation techniques and persistence mechanisms<br>
+                            • Documentation and reporting best practices for security assessments
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!--=============== CONTACT ===============-->
+        <section class="contact section" id="contact">
+            <sapn class="section__subtitle">Get in touch</sapn>
+            <h3 class="section__title">Contact Me</h3>
+
+            <div class="contact__container container grid">
+                <div class="contact__content">
+                    <h3 class="contact__title contact__title-info">Talk to me</h3>
+
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class='bx bx-mail-send contact__card-icon'></i>
+                            <h3 class="contact__card-title">Email</h3>
+                            <span class="contact__card-data">mosesokwiri46@gmail.com</span>
+
+                            <a href="mailto:mosesokwiri46@gmail.com" target="_blank" class="contact__button">
+                                Write Me <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class='bx bxl-linkedin contact__card-icon'></i>
+                            <h3 class="contact__card-title">LinkedIn</h3>
+                            <span class="contact__card-data">linkedin.com/in/mosesmakutsa</span>
+
+                            <a href="https://linkedin.com/in/mosesmakutsa" target="_blank" class="contact__button">
+                                Connect <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class='bx bxl-github contact__card-icon'></i>
+                            <h3 class="contact__card-title">GitHub</h3>
+                            <span class="contact__card-data">github.com/makutsa</span>
+
+                            <a href="https://github.com/makutsa" target="_blank" class="contact__button">
+                                View Profile <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class='bx bxl-twitter contact__card-icon'></i>
+                            <h3 class="contact__card-title">X (Twitter)</h3>
+                            <span class="contact__card-data">@omwami_1</span>
+
+                            <a href="https://x.com/omwami_1" target="_blank" class="contact__button">
+                                Follow Me <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class='bx bx-phone contact__card-icon'></i>
+                            <h3 class="contact__card-title">Phone</h3>
+                            <span class="contact__card-data">+254 791 387 576</span>
+
+                            <a href="tel:+254791387576" target="_blank" class="contact__button">
+                                Call Me <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__content">
+                    <h3 class="contact__title contact__title-form">Write Me your Message</h3>
+
+                    <form action="" class="contact__form">
+                        <div class="contact__form-div">
+                            <label for="" class="contact__form-tag">Name</label>
+                            <input type="text" placeholder="Enter name" class="contact__form-input">
+                        </div>
+
+                        <div class="contact__form-div">
+                            <label for="" class="contact__form-tag">Mail</label>
+                            <input type="text" placeholder="Enter email" class="contact__form-input">
+                        </div>
+
+                        <div class="contact__form-div contact__form-area">
+                            <label for="" class="contact__form-tag">Message</label>
+                            <textarea name="" id="" cols="30" rows="10" placeholder="Write your Message"
+                                class="contact__form-input "></textarea>
+                        </div>
+
+
+                        <button class="button">
+                            Send Message
+                        </button>
+                    </form>
+
+                </div>
+
+        </section>
+    </main>
+
+    <!--=============== FOOTER ===============-->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Moses Makutsa</h1>
+
+            <ul class="footer__list">
+                <li class="footer__item">
+                    <a href="#home" class="footer__link">Home</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#about" class="footer__link">About</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#skills" class="footer__link">Skills</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#projects" class="footer__link">Projects</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#challenges" class="footer__link">Challenges</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#contact" class="footer__link">Contact</a>
+                </li>
+            </ul>
+
+            <ul class="footer__social">
+                <li class="footer__social-item">
+                    <a href="https://linkedin.com/in/mosesmakutsa" target="_blank" class="footer__social-link">
+                        <i class='bx bxl-linkedin footer__social-icon'></i>
+                    </a>
+                </li>
+                <li class="footer__social-item">
+                    <a href="https://github.com/makutsa" target="_blank" class="footer__social-link">
+                        <i class='bx bxl-github footer__social-icon'></i>
+                    </a>
+                </li>
+                <li class="footer__social-item">
+                    <a href="https://x.com/omwami_1" target="_blank" class="footer__social-link">
+                        <i class='bx bxl-twitter footer__social-icon'></i>
+                    </a>
+                </li>
+                <li class="footer__social-item">
+                    <a href="mailto:mosesokwiri46@gmail.com" target="_blank" class="footer__social-link">
+                        <i class='bx bx-envelope footer__social-icon'></i>
+                    </a>
+                </li>
+            </ul>
+
+            <span class="footer__copy">
+                &#169; 2024 Moses Makutsa. All rights reserved.
+            </span>
+        </div>
+    </footer>
+
+    <!--=============== SCROLLREVEAL ===============-->
+
+    <!-- <script src="assets/js/scrollreveal.min.js"></script> -->
+    <script src="https://unpkg.com/scrollreveal/dist/scrollreveal.min.js"></script>
+
+
+    <!--=============== MIXITUP FILTER ===============-->
+    <script src="assets/js/mixitup.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+  </body>
+  
+  </html>
